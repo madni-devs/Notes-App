@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Notes App</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 class="main-heading">Notes App</h1>
+    </header>
+    <main class="main">
+      <div class="search-container">
+        <i class="fa-solid fa-search search-icon">₹</i>
+        <input
+          type="search"
+          placeholder="Search Your Note..."
+          class="search-bar"
+        />
+      </div>
+      <div class="add-div">
+        <i class="fa-solid fa-plus"></i>
+        <a class="btn add-btn">Note</a>
+      </div>
+    </main>
+    <div class="your-notes">
+      <div class="your-notes-head">
+        <h2 class="head-title">Your Notes</h2>
+      </div>
+    </div>
+    <dialog class="add-dialog">
+      <div class="dialog-cont">
+        <div class="dialog-div">
+          <input
+            type="text"
+            placeholder="Title"
+            maxlength="20"
+            class="dialog-title"
+          />
+          <textarea class="dialog-body" placeholder="Note"></textarea>
+          <div class="dialog-btn-div">
+            <a class="btn discard-btn">Discard</a>
+            <a class="btn save-btn">Save</a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/eruda"></script>
+    <script>
+      eruda.init();
+    </script>
+  </body>
+</html>
