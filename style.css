@@ -1,6 +1,7 @@
 * {
   margin: 0;
   padding: 0;
+  font-family: "Poppins", Sans-Serif;
   box-sizing: border-box;
   color: var(--text-color);
 }
@@ -32,19 +33,20 @@ header {
   margin-bottom: 4.8rem;
 }
 main {
+  margin-bottom: 4.8rem;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 1.8rem;
-  flex-wrap: wrap;
-  margin-bottom: 4.8rem;
+  flex-direction: column;
 }
 .search-container {
   background: var(--light-bg);
   padding: 0.8rem;
   border-radius: 1.8rem;
   display: grid;
-  grid-template-columns: 2.5rem auto;
+  grid-template-columns: 2rem auto;
+  gap: 0.5rem;
   align-items: center;
   justify-content: center;
 }
@@ -54,6 +56,8 @@ main {
   border: none;
   outline: none;
   font-size: 1.8rem;
+  font-weight: 500;
+  width: 100%;
 }
 .search-bar::placeholder {
   color: var(--text-color);
@@ -62,7 +66,7 @@ main {
   font-size: 1.8rem;
 }
 .add-div {
-  text-align: center;
+  width: max-content;
 }
 .btn {
   text-decoration: none;
@@ -71,25 +75,40 @@ main {
   border-radius: 1.8rem;
   font-size: 1.8rem;
 }
-.add-btn {
+.add-div {
   background: var(--accent-color);
+}
+.add-btn {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.fa-plus {
+  font-weight: 600;
 }
 .your-notes-head {
   margin-bottom: 4.8rem;
 }
+.your-notes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.8rem;
+}
 .head-title {
   font-size: 2.8rem;
   font-weight: 700;
+  text-align: center;
 }
-
 .note {
   padding: 1.8rem;
   border-radius: 1.8rem;
   background: var(--light-bg);
   position: relative;
-  max-height: 15rem;
-  max-width: 50rem;
   overflow: hidden;
+  max-height: 15rem;
+  width: 100%;
+  max-width: 50rem;
   margin-bottom: 2rem;
 }
 .note-title {
@@ -101,6 +120,7 @@ main {
   color: var(--note-text);
   font-weight: 400;
   font-size: 1.4rem;
+  overflow: auto;
 }
 .note-date {
   color: var(--accent-color);
@@ -114,6 +134,7 @@ main {
   padding: 0.8rem;
   font-size: 1.8rem;
   font-weight: 700;
+  transition: 0.5s;
   position: absolute;
   top: 50%;
   left: 50%;
